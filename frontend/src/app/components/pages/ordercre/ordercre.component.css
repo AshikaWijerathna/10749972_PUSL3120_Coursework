@@ -1,0 +1,24 @@
+.container{
+  margin-top: 1rem;
+  display:flex;
+  justify-content: center;
+  flex-wrap:wrap;
+}
+.conten{
+  display:flex;
+  flex-direction:column;
+  width:100%;
+  max-width: 40rem;
+  margin-right: 2rem;
+}
+.ordertrackdetai{
+  margin-bottom: 2rem;
+}
+.ordertrackdetai > div {
+  margin-top:2rem;
+  font-size: 2rem;
+}
+.ordertrackdetai strong{
+  display:inline-block;
+  width:30%;
+}

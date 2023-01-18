@@ -1,0 +1,43 @@
+
+<div class="container">
+    <div class="details">
+        <app-titlename title="User Register Page"></app-titlename>
+        <form [formGroup]="RegisterForm"   method="post" (ngSubmit)="submit()">
+            <app-helpinput
+            [control]="fc.username"
+            [error]="isSubmitted"
+            label="Enter Name">
+           </app-helpinput>
+
+            <app-helpinput
+            [control]="fc.email"
+            [error]="isSubmitted"
+            label="Enter Email"
+            type="email">
+            </app-helpinput>
+
+            <app-helpinput
+            [control]="fc.password"
+            [error]="isSubmitted"
+            label="Enter Password"
+            type="password">
+            </app-helpinput>
+
+            <app-helpinput
+            [control]="fc.useraddress"
+            [error]="isSubmitted"
+            label="Enter Address"
+            >
+            </app-helpinput>
+
+            <app-helpbtn text="Continue"></app-helpbtn>
+
+            <div class="loginpage">
+                Already a User? &nbsp;
+                <a routerLink="/loginpage" [queryParams]="{returnUrl: returnUrl}"> Login</a>
+            </div>
+
+
+        </form>
+    </div>
+</div>

@@ -1,0 +1,39 @@
+<app-search></app-search>
+<app-tags></app-tags>
+<app-notfoundpage
+[visiblepart]="!foods || !foods.length"
+resetText="Search Again"
+></app-notfoundpage>
+<ul>
+  <li *ngFor="let food of foods">
+    <a routerLink="/food/{{food.id}}">
+      <img [src]="food.foodImageUrl" [alt]="food.foodname"/>
+      <div class="content">
+        <div class="foodname">
+          {{food.foodname}}
+        </div>
+        <span class="favourite {{food.favourite?'':'not'}}"> ❤</span>
+        <div>
+
+        </div>
+        <div class="item-footer">
+          <div class="foodorigins">
+            <span *ngFor="let origin of food.foodorigins">
+              {{origin}}
+            </span>
+          </div>
+
+          <div class="cooking-duration">
+            <span>🕒</span>
+            {{food.cookingduration}}
+          </div>
+        </div>
+
+        <div class="foodprice">
+          <span>{{food.foodprice | currency}}</span>
+        </div>
+      </div>
+    </a>
+  </li>
+</ul>
+<app-pagefooter></app-pagefooter>

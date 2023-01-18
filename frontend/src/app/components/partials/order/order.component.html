@@ -1,0 +1,26 @@
+<table>
+    <tr>
+        <td colspan="4">
+        <h3>Ordered Items:</h3></td>
+    </tr>
+    <tr *ngFor="let item of order.items">
+        <td>
+            <a routerLink="/food/{{item.food.id}}">
+                <img [src]="item.food.foodImageUrl"/>
+            </a>
+        </td>
+        <td>{{item.food.foodname}}</td>
+        <td>{{item.food.foodprice | currency}}</td>
+        <td>{{item.cartquantity}}</td>
+        <td>{{item.cartprice | currency}}</td>
+    </tr>
+    <tr>
+        <td colspan="2"></td>
+        <td>Total Price: </td>
+        <td>
+                <strong>{{order.carttotalPrice | currency}}</strong>
+        </td>
+
+
+    </tr>
+</table>

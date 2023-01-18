@@ -1,0 +1,50 @@
+.container{
+  margin-top: 2rem;
+  display: flex;
+  margin: 0 3rem 6rem 3rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.order{
+  width: 44rem;
+  margin-right: 4rem;
+}
+
+.deailSummary > div {
+  display: flex;
+  margin-top: 0.7rem;
+}
+
+.deailSummary span {
+  font-size: 1.2rem;
+}
+
+.deailSummary h3{
+  margin: 0 1rem 0 0;
+  flex-basis: 5rem;
+}
+.buttoncomponent{
+  flex-basis: 100%;
+  display: flex;
+  justify-content: center;
+}
+.buttons{
+  margin: 4rem;
+  width:44rem;
+}
+button{
+  color:white;
+  background-color: rgb(52, 133, 133);
+  width: 100%;
+  height: 4rem;
+  opacity: 0.7;
+  font-size: 1.6rem;
+  border: none;
+  border-radius: 0.5rem;
+  box-shadow: 2px 2px 2px 2px gray;
+}
+button:hover{
+  opacity:1;
+  cursor: pointer;
+}
+

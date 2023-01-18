@@ -1,0 +1,15 @@
+<div class="container">
+  <div class="conten" *ngIf="order">
+    <h1>Order Track #{{order.id}}</h1>
+    <div class="ordertrackdetai"></div>
+
+    <div><strong>Order Name: </strong>{{order.username}}</div>
+    <div><strong>User Address: </strong>{{order.useraddress}}</div>
+    <div><strong>User Order Status: </strong>{{order.orderstatus}}</div>
+    <div *ngIf="order.paymentNo">
+      <strong>Payment Number: </strong>{{order.paymentNo}}
+    </div>
+    <app-order [order]="order"></app-order>
+
+  </div>
+</div>

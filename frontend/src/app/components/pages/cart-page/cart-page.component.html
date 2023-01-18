@@ -1,0 +1,46 @@
+<app-titlename title="Food Cart Page" margin="1.5rem 0 0 0.2rem"></app-titlename>
+<app-notfoundpage
+ [visiblepart]="!cart || !cart.cartitems.length"
+ notFoundMesspart="Cart is Empty"
+ resetText="Ready Go to the Home page"></app-notfoundpage>
+<div *ngIf="cart && cart.cartitems.length > 0" class="container">
+  <ul>
+    <li *ngFor="let cartItem of cart.cartitems">
+      <div>
+        <img [src]="cartItem.food.foodImageUrl" [alt]="cartItem.food.foodname">
+      </div>
+      <div>
+        <a routerLink="/food/{{cartItem.food.id}}"></a>
+      </div>
+      <div>
+        <select #quantitySelect [value]="cartItem.cartquantity" (change)="changeQuantity(cartItem, quantitySelect.value)">
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4</option>
+          <option>5</option>
+          <option>6</option>
+          <option>7</option>
+          <option>8</option>
+          <option>9</option>
+          <option>10</option>
+        </select>
+      </div>
+      <div>
+        {{cartItem.cartprice | currency}}
+      </div>
+
+      <div>
+        <button class="remove-food-button" (click)="removeFromCart(cartItem)">
+          Remove From Cart
+        </button>
+      </div>
+    </li>
+  </ul>
+  <div class="checkout">
+    <div class="foodcount">{{cart.carttotalCount}}</div>
+    <div class="foodprice">{{cart.carttotalPrice|currency}}</div>
+    <a routerLink="/ordercheckout">Proceed to the checkout</a>
+  </div>
+
+</div>

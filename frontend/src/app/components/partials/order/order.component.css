@@ -1,0 +1,25 @@
+table{
+    width:100%;
+    border: 4px solid aliceblue;
+    margin-top: 3rem;
+    border-radius: 5px;
+    padding: 2.5rem 3rem;
+}
+
+h3{
+    margin-top: 2.5rem;
+    margin-left: 2rem;
+    color:gray
+}
+a:hover{
+    opacity: 1;
+}
+td{
+    height: 3.5rem;
+}
+td img{
+    width: 3.5rem;
+    height: 3.5rem;
+    object-fit: cover;
+    border-radius: 100rem;
+}

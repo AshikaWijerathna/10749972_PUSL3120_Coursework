@@ -1,0 +1,24 @@
+<div class="container">
+    <div class="order">
+        <app-titlename title="Order Food Summary" fontSize="1.6rem"></app-titlename>
+        <div class="deailSummary">
+            <div>
+                <h3>Name</h3>
+                <span>{{order.username}}</span>
+            </div>
+            <div>
+                <h3>Address</h3>
+                <span>{{order.useraddress}}</span>
+            </div>
+
+        </div>
+        <app-order [order]="order"></app-order>
+
+        <div class="buttoncomponent">
+            <div class="buttons">
+              <app-pbutton [order]="order"></app-pbutton>
+
+            </div>
+        </div>
+    </div>
+</div>

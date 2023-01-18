@@ -1,0 +1,25 @@
+<div class="container">
+    <div class="classdetails">
+        <app-titlename title="User Login"></app-titlename>
+
+        <form [formGroup]="LoginForm" (ngSubmit)="submit()">
+            <app-helpinput
+            [control]="fc.email"
+            [error]="isSubmitted"
+            type="email"
+            label="Enter Email"></app-helpinput>
+
+            <app-helpinput
+            [control]="fc.password"
+            [error]="isSubmitted"
+            type="password"
+            label="Enter Password"></app-helpinput>
+
+            <app-helpbtn text="Submit"></app-helpbtn>
+            <div class="registerpage">
+                New User? &nbsp;
+                <a routerLink="/registerpage" [queryParams]="{returnUrl:returnUrl}">Register</a>
+            </div>
+        </form>
+    </div>
+</div>

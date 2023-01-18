@@ -1,0 +1,22 @@
+<div class="container">
+    <div class="order">
+        <app-titlename title="Order List Form" fontSize="1.6rem"></app-titlename>
+        <form [formGroup]="checkoutForm">
+            <app-helpinput [control]="fc.username" label="Enter Name"></app-helpinput>
+            <app-helpinput [control]="fc.useraddress" label="Enter Address"></app-helpinput>
+        </form>
+        <app-order [order]="order"></app-order>
+        <div class="map">
+            <app-titlename title="Choose Address on the map" fontSize="2rem"></app-titlename>
+            <map [order]="order"></map>
+
+        </div>
+        <div class="buttoncomponent">
+            <div class="buttons">
+                <button (click)="createOrder()">
+                    Pay Amount
+                </button>
+            </div>
+        </div>
+    </div>
+</div>

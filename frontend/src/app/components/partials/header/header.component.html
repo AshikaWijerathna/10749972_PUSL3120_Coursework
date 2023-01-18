@@ -1,0 +1,21 @@
+<header>
+  <div class="container">
+    <a routerLink="/" class="weblogo">AW Food!</a>
+    <nav>
+      <ul>
+        <li *ngIf="!authentication">
+          <a routerLink="/loginpage">User Login</a>
+        </li>
+        <li *ngIf="authentication" class="menu-container">
+          <a routerLink="/userdashboard">{{user.username}}</a>
+          <div class="menu">
+            <a (click)="logoutfood()">Logout</a>
+          </div>
+        </li>
+        <li>
+          <a routerLink="/cart-page">Cart <span *ngIf="cartFoodQuantity">{{cartFoodQuantity}}</span></a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,21 @@
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:100%;
+    margin-top: 6rem;
+}
+.classdetails{
+    width: 30rem;
+}
+
+form{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.registerpage{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

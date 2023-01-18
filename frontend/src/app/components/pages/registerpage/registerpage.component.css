@@ -1,0 +1,15 @@
+.container{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    height: 100%;
+    margin-top: 5rem;
+}
+.details{
+    width:34rem;
+}
+.loginpage{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
