@@ -12,7 +12,7 @@
   "scripts": {
     "start": "cd ebackend/built && node backendServer.js",
     "prebuild": "cd ebackend && npm run build",
-    "build": "cd frontend && npm run start",
+    "build": "cd frontend && npm run build",
     "wdio": "wdio run ./wdio.conf.ts"
   },
   
