@@ -8,6 +8,14 @@
   "directories": {
     "test": "test"
   },
+
+  "scripts": {
+    "start": "cd ebackend/built && node backendServer.js",
+    "prebuild": "cd ebackend && npm run build",
+    "build": "cd frontend && npm run start",
+    "wdio": "wdio run ./wdio.conf.ts"
+  },
+  
   "dependencies": {
     "acorn": "^8.8.1",
     "acorn-walk": "^8.2.0",
@@ -422,12 +430,7 @@
     "typescript": "^4.9.4",
     "wdio-chromedriver-service": "^8.0.1"
   },
-  "scripts": {
-    "start": "cd ebackend/built && node backendServer.js",
-    "prebuild": "cd ebackend && npm run build",
-    "build": "cd frontend && npm run build",
-    "wdio": "wdio run ./wdio.conf.ts"
-  },
+
   "repository": {
     "type": "git",
     "url": "git+https://github.com/AshikaWijerathna/10749972_PUSL3120_Coursework.git"
