@@ -1,4 +1,6 @@
-const SERVER_URL = 'http://localhost:3000';
+import { environment } from "src/environments/environment";
+
+const SERVER_URL = environment.production? '' : 'http://localhost:3000';
 
 export const FOODS_URL = SERVER_URL + '/api/v1/foods';
 export const FOODSKEY_URL = FOODS_URL + '/search/';

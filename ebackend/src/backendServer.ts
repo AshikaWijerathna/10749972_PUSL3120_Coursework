@@ -1,5 +1,6 @@
 import dotenv from 'dotenv';
 dotenv.config();
+
 import bodyParser from 'body-parser';
 import express from "express";
 import cors from "cors";
@@ -25,7 +26,12 @@ app.use('/api/v1/foods', foodRouter);
 app.use('/api/v1/users', userRouter);
 app.use('/api/v1/order', orderRouter);
 
-const port = 3000;
+app.use(express.static('public'));
+app.get('*', (req,res) => {
+    res.sendFile(__dirname + '/public/index.html');
+})
+
+const port = process.env.PORT || 3000;
 app.listen(port, ()=> {
     console.log("Web server on port http://localhost:"+ port);
 })

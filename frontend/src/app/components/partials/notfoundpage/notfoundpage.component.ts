@@ -10,7 +10,7 @@ export class NotfoundpageComponent implements OnInit {
   @Input()
   visiblepart = false;
   @Input()
-  notFoundMesspart = "Nothing related found!"
+  notFoundMesspart = "Nothing related found!";
   @Input()
   resetText = "Reset text";
   @Input()

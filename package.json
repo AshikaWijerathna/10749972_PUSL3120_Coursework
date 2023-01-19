@@ -2,8 +2,8 @@
   "name": "10749972_pusl3120_coursework",
   "version": "1.0.0",
   "engines": {
-    "node": ">=18 <19"
-  }, 
+    "node": ">=16 <19"
+  },
   "description": "-Front end Development",
   "directories": {
     "test": "test"
