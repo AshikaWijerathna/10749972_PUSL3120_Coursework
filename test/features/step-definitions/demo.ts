@@ -23,7 +23,10 @@ Then(/^Click on the first search result$/, async function(){
 Then(/^URL should match (.*)$/,async function(ExpectedURL){
     console.log(`>> ExpectedURL: $(ExpectedURL)`)
     let url = await browser.getUrl()
-    chai.expect(url).to.equal(ExpectedURL)
-    
+    chai.expect(url).to.equal(ExpectedURL) 
+})
+
+Given(/^ A web page is opened/, async function(){
+
 })
    

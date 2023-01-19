@@ -9,7 +9,7 @@ export const config: Options.Testrunner = {
     runner: 'local',
     autoCompileOpts: {
         tsNodeOpts: {
-            project: './tsconfig.json'
+            project: './tsconfig.e2e.json'
         }
     },
     
