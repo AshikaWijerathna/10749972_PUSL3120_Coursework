@@ -26,7 +26,4 @@ Then(/^URL should match (.*)$/,async function(ExpectedURL){
     chai.expect(url).to.equal(ExpectedURL) 
 })
 
-Given(/^ A web page is opened/, async function(){
 
-})
-   
