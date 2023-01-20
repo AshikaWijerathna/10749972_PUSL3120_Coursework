@@ -1,9 +1,10 @@
-#Feature: Web Interactions
+Feature: Web Interactions
 
-    #Scenario Outline: Demo Web Interactions
-      #Given A web page is opened
-      #When Search with <SearchItem>
+    @demo
+    Scenario Outline: Demo Web Interactions
+      Given A web page is opened
+      When Perform web interactions
       
-      #Examples:
-          # | TestID      |        
-          # | Demo_TC002  |
+      Examples:
+           | TestID      |        
+           | Demo_TC002  |
