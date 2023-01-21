@@ -1,0 +1,61 @@
+{
+    "gherkinDocument":{
+        "feature":{
+            "tags":[],
+            "location":{
+                "line":1,
+                "column":1
+                },
+                "language":"en",
+                "keyword":"Feature",
+                "name":"Demo feature",
+                "description":"",
+                "children":[{
+                    "scenario":{
+                        "id":"8",
+                        "tags":[{
+                            "location":{
+                                "line":3,
+                                "column":5
+                                },
+                                "name":"@demo",
+                                "id":"5"
+                                },
+                                {
+                                    "location":{
+                                        "line":3,
+                                        "column":11
+                                        },
+                                        "name":"@smoke",
+                                        "id":"6"
+                                        },
+                                        {
+                                            "location":{
+                                                "line":3,
+                                                "column":18
+                                                },
+                                                "name":"@debug",
+                                                "id":"7"}],
+                                                "location":{
+                                                    "line":4,
+                                                    "column":5},
+                                                    "keyword":"Scenario Outline",
+                                                    "name":"<TestID>Run Web  feature",
+                                                    "description":"","steps":[{
+                                                        "id":"0",
+                                                        "location":{
+                                                            "line":5,
+                                                            "column":7},
+                                                            "keyword":"Given ",
+                                                            "keywordType":"Context",
+                                                            "text":"A web page open"},
+                                                            {
+                                                                "id":"1",
+                                                                "location":{
+                                                                    "line":6,
+                                                                    "column":7},
+                                                                    "keyword":"Then ",
+                                                                    "keywordType":"Outcome",
+                                                                    "text":"contain <ProductNumber>"}],
+                                                                    "examples":[{"id":"4","tags":[],"location":{"line":8,"column":7},"keyword":"Examples","name":"","description":"","tableHeader":{"id":"2","location":{"line":9,"column":12},"cells":[{"location":{"line":9,"column":14},"value":"TestID"},{"location":{"line":9,"column":23},"value":"ProductNumber"}]},"tableBody":[{"id":"3","location":{"line":10,"column":12},"cells":[{"location":{"line":10,"column":14},"value":"Demo_TC002"},{"location":{"line":10,"column":29},"value":"15"}]}]}]}}]},"comments":[],"uri":"D:\\10749972_PUSL3120_Coursework\\test\\features\\demo\\count.feature"},"pickle":{"id":"11","uri":"D:\\10749972_PUSL3120_Coursework\\test\\features\\demo\\count.feature","astNodeIds":["8","3"],"name":"Demo_TC002Run Web  feature","language":"en","steps":[{"id":"9","text":"A web page open","type":"Context","astNodeIds":["0","3"],"keyword":"Given "},{"id":"10","text":"contain 15","type":"Outcome","astNodeIds":["1","3"],"keyword":"Then "}],"tags":[{"name":"@demo","astNodeId":"5"},{"name":"@smoke","astNodeId":"6"},{"name":"@debug","astNodeId":"7"}]},"testCaseStartedId":"25"}
+

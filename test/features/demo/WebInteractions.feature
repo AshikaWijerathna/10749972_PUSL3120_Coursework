@@ -1,10 +1,10 @@
-Feature: Web Interactions
+#Feature: Web Interactions
 
-    @demo
-    Scenario Outline: Demo Web Interactions
-      Given A web page is opened
-      When Perform web interactions
+    #@demo @smoke @debug
+   # Scenario Outline: <TestID>Demo Web Interactions
+      #Given A web page is opened
+      #When Perform web interactions
       
-      Examples:
-           | TestID      |        
-           | Demo_TC002  |
+      #Examples:
+           #| TestID      |        
+           #| Demo_TC001  |

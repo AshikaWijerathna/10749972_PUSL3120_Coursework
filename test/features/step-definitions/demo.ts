@@ -1,44 +1,23 @@
 import {Given, When, Then} from "@cucumber/cucumber";
 import chai from "chai"
 
-/*
-Given(/^Google page is opened$/, async function(){
-    console.log("Before openning the browser...");
-    await browser.url('https://www.google.com')
-    await browser.pause(7000)
-    console.log("After openning the browser")
-})
-
-When(/^Search with (.*)/, async function(SearchItem){
-    console.log(`>> SearchItem: ${SearchItem}`);
-    let ele = await $(`[name=q]`)
-    await ele.setValue(SearchItem)
-    await browser.keys("Enter")
-})
-
-Then(/^Click on the first search result$/, async function(){
-    let ele = await $(`<h1>`)
-    ele.click()
-})
-
-Then(/^URL should match (.*)$/,async function(ExpectedURL){
-    console.log(`>> ExpectedURL: $(ExpectedURL)`)
-    let url = await browser.getUrl()
-    chai.expect(url).to.equal(ExpectedURL) 
-})
-*/
-
-
 /** 
  * Web Interaction
  */
-
-
+/*
+Given(/^A web page is opened$/, async function () {
+    await browser.url("")
+    await browser.setTimeout({implicit: 20000, pageLoad: 10000})
+    await browser.maximizeWindow()
+})
+*/
+/*
 Given(/^A web page is opened$/, async function () {
     await browser.url("/loginpage")
     await browser.setTimeout({implicit: 20000, pageLoad: 10000})
     await browser.maximizeWindow()
 })
+
 When(/^Perform web interactions$/, async function(){
     /**
      * Input box
@@ -48,15 +27,77 @@ When(/^Perform web interactions$/, async function(){
      * click and type
      * slow typing
      */
-    let ele = await $(`[type="email"]`)
-    await ele.click()
-    await ele.addValue("mveifvmrk@gmail.com")
-    let ele1 = await $(`[type="password"]`)
-    await ele1.click()
-    await ele1.addValue("enteremail")
+    /** 
+    let ele = await $('/html/body/app-root/app-loginpage/div/div/form/app-helpinput[1]/app-loginhelp/div/div/input')
+    await ele.setValue("mveifvmrk@gmail.com")
+    let ele1 = await $('/html/body/app-root/app-loginpage/div/div/form/app-helpinput[2]/app-loginhelp/div/div/input')
+    await ele1.setValue("enteremail")
 
-
-   browser.pause(2000000)
-     
+   await browser.debug() 
 })
+*/
+
+/*
+Given(/^A web page is opened$/, async function () {
+    await browser.url("/registerpage")
+    await browser.setTimeout({implicit: 20000, pageLoad: 10000})
+    await browser.maximizeWindow()
+})
+
+When(/^Perform web interactions$/, async function(){
+    /**
+     * Input box
+     * Actions: 
+     * type to the input box
+     * clear the field and type nor just addvalues
+     * click and type
+     * slow typing
+     */
+    /*
+    let ele = await $('/html/body/app-root/app-registerpage/div/div/form/app-helpinput[1]/app-loginhelp/div/div/input')
+    await ele.setValue("vkmerk@gmail.com")
+    let ele1 = await $('/html/body/app-root/app-registerpage/div/div/form/app-helpinput[2]/app-loginhelp/div/div/input')
+    await ele1.setValue("lmbhrl4k;tbnm")
+    let ele2 = await $('/html/body/app-root/app-registerpage/div/div/form/app-helpinput[3]/app-loginhelp/div/div/input')
+    await ele2.setValue("ovfn3rwokvj3")
+    let elemk = await $('/html/body/app-root/app-registerpage/div/div/form/app-helpinput[4]/app-loginhelp/div/div/input')
+    await elemk.setValue("lkcnwvkr")
+
+   await browser.debug() 
+})*/
+
+/*
+
+Given(/^A web page is opened$/, async function () {
+    await browser.url("")
+    await browser.setTimeout({implicit: 20000, pageLoad: 10000})
+    await browser.maximizeWindow()
+})
+
+When(/^Perform web interactions$/, async function(){
+    /**
+     * Input box
+     * Actions: 
+     * type to the input box
+     * clear the field and type nor just addvalues
+     * click and type
+     * slow typing
+     */
+   /*
+   await browser.pause(7000)
+   await $('/html/body/app-root/app-home/ul/li[1]/a/img').click()
+   await browser.pause(7000)
+   await $('/html/body/app-root/app-foodpage/div/div/div[7]/button').click()
+   await browser.pause(7000)
+   await $('/html/body/app-root/app-cart-page/div/div/a').click()
+   await browser.pause(7000)
+   await $('/html/body/app-root/app-checkout/div/div/div[1]/map/div/button').click()
+   await browser.pause(7000)
+   await $('/html/body/app-root/app-checkout/div/div/div[2]/div/button').click()
+   */
+/*
+   await (await $('/html/body/app-root/app-home/ul/li[10]/a/img')).scrollIntoView(true)
+   await browser.debug() 
+})
+*/
 

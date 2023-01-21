@@ -1,0 +1,47 @@
+>> headless flag: N
+
+Execution of 2 workers started at 2023-01-21T23:18:25.633Z
+
+[0-0] >> headless flag: N
+[0-1] >> headless flag: N
+[0-0] RUNNING in chrome - file:///D:/10749972_PUSL3120_Coursework/test/features/demo/count.feature
+[0-0] >> World: {"gherkinDocument":{"feature":{"tags":[],"location":{"line":1,"column":1},"language":"en","keyword":"Feature","name":"Demo feature","description":"","children":[{"scenario":{"id":"8","tags":[{"location":{"line":3,"column":5},"name":"@demo","id":"5"},{"location":{"line":3,"column":11},"name":"@smoke","id":"6"},{"location":{"line":3,"column":18},"name":"@debug","id":"7"}],"location":{"line":4,"column":5},"keyword":"Scenario Outline","name":"<TestID>Run Web  feature","description":"","steps":[{"id":"0","location":{"line":5,"column":7},"keyword":"Given ","keywordType":"Context","text":"A web page open"},{"id":"1","location":{"line":6,"column":7},"keyword":"Then ","keywordType":"Outcome","text":"contain <ProductNumber>"}],"examples":[{"id":"4","tags":[],"location":{"line":8,"column":7},"keyword":"Examples","name":"","description":"","tableHeader":{"id":"2","location":{"line":9,"column":12},"cells":[{"location":{"line":9,"column":14},"value":"TestID"},{"location":{"line":9,"column":23},"value":"ProductNumber"}]},"tableBody":[{"id":"3","location":{"line":10,"column":12},"cells":[{"location":{"line":10,"column":14},"value":"Demo_TC002"},{"location":{"line":10,"column":29},"value":"15"}]}]}]}}]},"comments":[],"uri":"D:\\10749972_PUSL3120_Coursework\\test\\features\\demo\\count.feature"},"pickle":{"id":"11","uri":"D:\\10749972_PUSL3120_Coursework\\test\\features\\demo\\count.feature","astNodeIds":["8","3"],"name":"Demo_TC002Run Web  feature","language":"en","steps":[{"id":"9","text":"A web page open","type":"Context","astNodeIds":["0","3"],"keyword":"Given "},{"id":"10","text":"contain 15","type":"Outcome","astNodeIds":["1","3"],"keyword":"Then "}],"tags":[{"name":"@demo","astNodeId":"5"},{"name":"@smoke","astNodeId":"6"},{"name":"@debug","astNodeId":"7"}]},"testCaseStartedId":"26"}
+[0-0] 2023-01-21T23:18:30.940Z [[32mINFO[39m]: [Demo_TC002Run Web  feature]: Open the web page
+[0-0] >>Test ID for given step Demo_TC002Run Web  feature
+[0-0] 2023-01-21T23:18:34.911Z [[32mINFO[39m]: [Demo_TC002Run Web  feature]: Opened the web page
+[0-0] >> step:{"id":"9","text":"A web page open","type":"Context","astNodeIds":["0","3"],"keyword":"Given "}
+[0-0] >> scenario:{"id":"0","uri":"D:\\10749972_PUSL3120_Coursework\\test\\features\\demo\\count.feature","astNodeIds":["8","3"],"name":"Demo_TC002Run Web  feature","language":"en","steps":[{"id":"9","text":"A web page open","type":"Context","astNodeIds":["0","3"],"keyword":"Given "},{"id":"10","text":"contain 15","type":"Outcome","astNodeIds":["1","3"],"keyword":"Then "}],"tags":[{"name":"@demo","astNodeId":"5"},{"name":"@smoke","astNodeId":"6"},{"name":"@debug","astNodeId":"7"}]}
+[0-0] >> result:{"passed":true,"duration":975.379099}
+[0-0] Error in "0: Then contain 15"
+Step "contain 15" is not defined. You can ignore this error by setting cucumberOpts.ignoreUndefinedDefinitions as true.
+	at Feature(D:\10749972_PUSL3120_Coursework\test\features\demo\count.feature):1:1
+	at Scenario(<TestID>Run Web  feature):4:5
+	at Step(contain <ProductNumber>):6:7
+
+[0-0] FAILED in chrome - file:///D:/10749972_PUSL3120_Coursework/test/features/demo/count.feature
+
+ "spec" Reporter:
+------------------------------------------------------------------
+[chrome 109.0.5414.75 windows #0-0] Running: chrome (v109.0.5414.75) on windows
+[chrome 109.0.5414.75 windows #0-0] Session ID: d7742c00993fb1af975b86d2ef654cce
+[chrome 109.0.5414.75 windows #0-0]
+[chrome 109.0.5414.75 windows #0-0] » \test\features\demo\count.feature
+[chrome 109.0.5414.75 windows #0-0] Demo feature
+[chrome 109.0.5414.75 windows #0-0] Demo_TC002Run Web  feature
+[chrome 109.0.5414.75 windows #0-0]    ✓ Given A web page open
+[chrome 109.0.5414.75 windows #0-0]    ✖ Then contain 15
+[chrome 109.0.5414.75 windows #0-0]
+[chrome 109.0.5414.75 windows #0-0] 1 passing (4.7s)
+[chrome 109.0.5414.75 windows #0-0] 1 failing
+[chrome 109.0.5414.75 windows #0-0]
+[chrome 109.0.5414.75 windows #0-0] 1) Demo_TC002Run Web  feature Then contain 15
+[chrome 109.0.5414.75 windows #0-0] Step "contain 15" is not defined. You can ignore this error by setting cucumberOpts.ignoreUndefinedDefinitions as true.
+[chrome 109.0.5414.75 windows #0-0] Step "contain 15" is not defined. You can ignore this error by setting cucumberOpts.ignoreUndefinedDefinitions as true.
+[chrome 109.0.5414.75 windows #0-0] 	at Feature(D:\10749972_PUSL3120_Coursework\test\features\demo\count.feature):1:1
+[chrome 109.0.5414.75 windows #0-0] 	at Scenario(<TestID>Run Web  feature):4:5
+[chrome 109.0.5414.75 windows #0-0] 	at Step(contain <ProductNumber>):6:7
+[chrome 109.0.5414.75 windows #0-0]
+
+
+Spec Files:	 0 passed, 1 failed, 1 skipped, 2 total (100% completed) in 00:00:09 
+
