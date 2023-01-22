@@ -1,14 +1,14 @@
 {
     "compilerOptions": {
         "moduleResolution": "node",
-        "module":"CommonJS",
+        "module": "CommonJS",
         "types": [
             "node",
             "@wdio/globals/types",
             "expect-webdriverio",
             "@wdio/cucumber-framework"
         ],
-        "target": "ES2022",
+        "target": "es2022",
         "resolveJsonModule": true,
         "esModuleInterop": true 
 
