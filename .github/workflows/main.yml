@@ -1,14 +1,13 @@
 name: CI
 on:
   push:
-    branches: [ main]
+    branches: [ main ]
   pull_request:
-    branches: [ main]
+    branches: [ main ]
   workflow_dispatch:
 jobs:
   build:
     runs-on: windows-2019
-
     steps:
       - name: Install Chromium
         run: sudo apt-get install chromium-browser
@@ -16,7 +15,7 @@ jobs:
       - name: Use Node.js
         uses: actions/setup-node@v3
         with:
-          node-version: 18.x
+          node-version: 16.x
       - name: Install dependencies
         run: npm install
       - name: Running smoke tests
