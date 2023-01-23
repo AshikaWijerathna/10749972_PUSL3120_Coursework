@@ -1,0 +1,84 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1674346610744' stop='1674346615407'>
+    <name>Demo feature: Demo_TC002Run Web  feature</name>
+    <title>Demo feature: Demo_TC002Run Web  feature</title>
+    <test-cases>
+        <test-case start='1674346610745' status='passed' stop='1674346610747'>
+            <name></name>
+            <title></title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='0-0'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='chrome-109.0.5414.75'/>
+            </parameters>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1674346610747' status='passed' stop='1674346615399'>
+            <name>Given A web page open</name>
+            <title>Given A web page open</title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='0-0'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='chrome-109.0.5414.75'/>
+            </parameters>
+            <steps>
+                <step start='1674346610753' status='passed' stop='1674346610753'>
+                    <name>Open the web page</name>
+                    <title>Open the web page</title>
+                    <attachments/>
+                    <steps/>
+                </step>
+                <step start='1674346615391' status='passed' stop='1674346615391'>
+                    <name>Opened the web page</name>
+                    <title>Opened the web page</title>
+                    <attachments/>
+                    <steps/>
+                </step>
+            </steps>
+            <attachments/>
+        </test-case>
+        <test-case start='1674346615399' status='broken' stop='1674346615403'>
+            <name>Then contain 15</name>
+            <title>Then contain 15</title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='0-0'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='chrome-109.0.5414.75'/>
+            </parameters>
+            <steps/>
+            <attachments/>
+            <failure>
+                <message>Step "contain 15" is not defined. You can ignore this error by setting cucumberOpts.ignoreUndefinedDefinitions as true.</message>
+                <stack-trace>Step "contain 15" is not defined. You can ignore this error by setting cucumberOpts.ignoreUndefinedDefinitions as true.
+                	at Feature(D:\10749972_PUSL3120_Coursework\test\features\demo\count.feature):1:1
+                	at Scenario(&lt;TestID>Run Web  feature):4:5
+                	at Step(contain &lt;ProductNumber>):6:7
+                </stack-trace>
+            </failure>
+        </test-case>
+        <test-case start='1674346615403' status='passed' stop='1674346615405'>
+            <name></name>
+            <title></title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='0-0'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='chrome-109.0.5414.75'/>
+            </parameters>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>

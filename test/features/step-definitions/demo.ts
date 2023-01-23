@@ -1,16 +1,19 @@
 import {Given, When, Then} from "@cucumber/cucumber";
 import chai from "chai"
+import logger from "../../helper/logger"
 
 /** 
  * Web Interaction
  */
 /*
 Given(/^A web page is opened$/, async function () {
+    logger.info(`${this.testid}`);
     await browser.url("")
     await browser.setTimeout({implicit: 20000, pageLoad: 10000})
     await browser.maximizeWindow()
 })
 */
+
 /*
 Given(/^A web page is opened$/, async function () {
     await browser.url("/loginpage")

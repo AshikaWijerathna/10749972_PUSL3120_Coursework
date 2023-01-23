@@ -1,0 +1,62 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1674406895372' stop='1674406899377'>
+    <name>Login feature: &lt;TestID>Run Web  feature</name>
+    <title>Login feature: &lt;TestID>Run Web  feature</title>
+    <test-cases>
+        <test-case start='1674406895373' status='passed' stop='1674406895376'>
+            <name></name>
+            <title></title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='0-1'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='chrome-109.0.5414.75'/>
+            </parameters>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1674406895376' status='passed' stop='1674406899376'>
+            <name>Given A web page Login open</name>
+            <title>Given A web page Login open</title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='0-1'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='chrome-109.0.5414.75'/>
+            </parameters>
+            <steps>
+                <step start='1674406895379' status='passed' stop='1674406895379'>
+                    <name>Open the web page</name>
+                    <title>Open the web page</title>
+                    <attachments/>
+                    <steps/>
+                </step>
+                <step start='1674406899375' status='passed' stop='1674406899375'>
+                    <name>Opened the web page</name>
+                    <title>Opened the web page</title>
+                    <attachments/>
+                    <steps/>
+                </step>
+            </steps>
+            <attachments/>
+        </test-case>
+        <test-case start='1674406899376' status='passed' stop='1674406899376'>
+            <name></name>
+            <title></title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='0-1'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='chrome-109.0.5414.75'/>
+            </parameters>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>

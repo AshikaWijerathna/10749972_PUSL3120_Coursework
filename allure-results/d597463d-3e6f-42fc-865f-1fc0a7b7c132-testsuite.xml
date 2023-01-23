@@ -1,0 +1,118 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1674422575690' stop='1674422671106'>
+    <name>Register feature: Demo_TC003Run Web  feature</name>
+    <title>Register feature: Demo_TC003Run Web  feature</title>
+    <test-cases>
+        <test-case start='1674422575690' status='passed' stop='1674422575692'>
+            <name></name>
+            <title></title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='0-2'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='chrome-109.0.5414.75'/>
+            </parameters>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1674422575692' status='passed' stop='1674422609314'>
+            <name>Given A web page Regiter open</name>
+            <title>Given A web page Regiter open</title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='0-2'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='chrome-109.0.5414.75'/>
+            </parameters>
+            <steps>
+                <step start='1674422575696' status='passed' stop='1674422575696'>
+                    <name>Open the web page</name>
+                    <title>Open the web page</title>
+                    <attachments/>
+                    <steps/>
+                </step>
+                <step start='1674422609311' status='passed' stop='1674422609311'>
+                    <name>Opened the web page</name>
+                    <title>Opened the web page</title>
+                    <attachments/>
+                    <steps/>
+                </step>
+            </steps>
+            <attachments/>
+        </test-case>
+        <test-case start='1674422609314' status='passed' stop='1674422623813'>
+            <name>When Enter</name>
+            <title>When Enter</title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='0-2'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='chrome-109.0.5414.75'/>
+            </parameters>
+            <steps>
+                <step start='1674422609317' status='passed' stop='1674422609317'>
+                    <name>Enter</name>
+                    <title>Enter</title>
+                    <attachments/>
+                    <steps/>
+                </step>
+                <step start='1674422623806' status='passed' stop='1674422623806'>
+                    <name>Successfull</name>
+                    <title>Successfull</title>
+                    <attachments/>
+                    <steps/>
+                </step>
+            </steps>
+            <attachments/>
+        </test-case>
+        <test-case start='1674422623813' status='broken' stop='1674422671103'>
+            <name>Then Submit</name>
+            <title>Then Submit</title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='0-2'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='chrome-109.0.5414.75'/>
+            </parameters>
+            <steps>
+                <step start='1674422623814' status='passed' stop='1674422623814'>
+                    <name>Submit</name>
+                    <title>Submit</title>
+                    <attachments/>
+                    <steps/>
+                </step>
+            </steps>
+            <attachments>
+                <attachment title='Screenshot' source='0848cd13-afe4-4536-89ec-ec8165a36332-attachment.png' type='image/png' size='53333'/>
+            </attachments>
+            <failure>
+                <message>Error: Can't call click on element with selector "/html/body/app-root/app-loginpage/div/div/form/app-helpbtn/div/button" because element wasn't found</message>
+                <stack-trace>Error: Can't call click on element with selector "/html/body/app-root/app-loginpage/div/div/form/app-helpbtn/div/button" because element wasn't found
+                    at processTicksAndRejections (node:internal/process/task_queues:96:5)
+                    at async CustomWorld.&lt;anonymous> (D:\10749972_PUSL3120_Coursework\test\features\step-definitions\systemsignup.ts:40:5)</stack-trace>
+            </failure>
+        </test-case>
+        <test-case start='1674422671103' status='passed' stop='1674422671104'>
+            <name></name>
+            <title></title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='0-2'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='chrome-109.0.5414.75'/>
+            </parameters>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>

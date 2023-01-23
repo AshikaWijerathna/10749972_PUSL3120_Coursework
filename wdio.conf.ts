@@ -9,7 +9,6 @@ debug = undefined
 console.log(`>> headless flag: ${headless}`);
 import type { Options } from '@wdio/types'
 
-
 export const config: Options.Testrunner = {
     //
     // ====================
@@ -40,7 +39,6 @@ export const config: Options.Testrunner = {
     // then the current working directory is where your `package.json` resides, so `wdio`
     // will be called from there.
     //
-    currentDt: new Date(),
     specs: [
         './test/features/**/*.feature'
         // ToDo: define location for spec files here
@@ -76,19 +74,25 @@ export const config: Options.Testrunner = {
         // maxInstances can get overwritten per capability. So if you have an in-house Selenium
         // grid with only 5 firefox instances available you can make sure that not more than
         // 5 instances get started at a time.
-        maxInstances: 5,
+        maxInstances: 4,
         //
         browserName: 'chrome',
         "goog:chromeOptions": {
             args: headless.toUpperCase() === "Y" ? ["--disable-web-security", "--headless", "--disable-dev-shm-usage", "--window-size=1920,1080"] : []
 
         },
-        acceptInsecureCerts: true
+        acceptInsecureCerts: true,
         // If outputDir is provided WebdriverIO can capture driver session logs
         // it is possible to configure which logTypes to include/exclude.
         // excludeDriverLogs: ['*'], // pass '*' to exclude all driver session logs
-        // excludeDriverLogs: ['bugreport', 'server'],
-    }],
+        // excludeDriverLogs: ['bugreport', 'server'],    
+    },
+    {
+        maxInstances: 4,
+        browserName: 'firefox',
+        acceptInsecureCerts: true   
+    }
+],
     //
     // ===================
     // Test Configurations
@@ -96,9 +100,7 @@ export const config: Options.Testrunner = {
     // Define all options that are relevant for the WebdriverIO instance here
     //
     // Level of logging verbosity: trace | debug | info | warn | error | silent
-    
     logLevel: (debug || '').toUpperCase() ==="Y" ? 'info': 'error',
-    //
     // Set specific log levels per logger
     // loggers:
     // - webdriver, webdriverio
@@ -137,7 +139,7 @@ export const config: Options.Testrunner = {
     // Services take over a specific job you don't want to take care of. They enhance
     // your test setup with almost no effort. Unlike plugins, they don't add new
     // commands. Instead, they hook themselves up into the test process.
-    services: ['chromedriver'],
+    services: ['chromedriver','geckodriver'],
     
     // Framework you want to run your specs with.
     // The following are supported: Mocha, Jasmine, and Cucumber
@@ -159,14 +161,12 @@ export const config: Options.Testrunner = {
     // Test reporter for stdout.
     // The only one supported by default is 'dot'
     // see also: https://webdriver.io/docs/dot-reporter
-    reporters: ['spec',
-    ['allure', 
-       {
+    reporters: ['spec',['allure', 
+    {
         outputDir: 'allure-results',
         disableWebdriverStepsReporting: true,
         useCucumberStepReporting: true
-       }
-    ]],
+    }]],
 
 
     //
@@ -191,7 +191,7 @@ export const config: Options.Testrunner = {
         // <string> (expression) only execute the features or scenarios with tags matching the expression
         tagExpression: '',
         // <number> timeout for step definitions
-        timeout: 500000,
+        timeout: 600000,
         // <boolean> Enable this config to treat undefined definitions as warnings.
         ignoreUndefinedDefinitions: false
     },
@@ -209,9 +209,8 @@ export const config: Options.Testrunner = {
      * @param {Object} config wdio configuration object
      * @param {Array.<Object>} capabilities list of capabilities details
      */
-     onPrepare: function (config, capabilities) {
-        if(process.env.RUNNER === "MAIN" && fs.rmdirSync("/allure-results", {recursive: true}));  
-     },
+    // onPrepare: function (config, capabilities) {
+    // },
     /**
      * Gets executed before a worker process is spawned and can be used to initialise specific service
      * for that worker as well as modify runtime environments in an async fashion.
@@ -273,15 +272,15 @@ export const config: Options.Testrunner = {
      * @param {ITestCaseHookParameter} world    world object containing information on pickle and test step
      * @param {Object}                 context  Cucumber World object
      */
-    beforeScenario: function (world, context) {
+     beforeScenario: function (world, context) {
         console.log(`>> World: ${JSON.stringify(world)}`);
         let arr = world.pickle.name.split(/:/)
         if(arr.length > 0){
             //@ts-ignore
             browser.options.testid = arr[0]
         }
-        //@ts-ignore
-        if(!browser.options.testid) throw Error(`testid is not defined ${world.pickle.name}`)
+         //@ts-ignore
+         if(!browser.options.testid) throw Error(`testid is not defined ${world.pickle.name}`)
     },
     /**
      *
@@ -290,8 +289,8 @@ export const config: Options.Testrunner = {
      * @param {IPickle}            scenario scenario pickle
      * @param {Object}             context  Cucumber World object
      */
-    //beforeStep: function (step, scenario, context) {
-    //},
+    // beforeStep: function (step, scenario, context) {
+    // },
     /**
      *
      * Runs after a Cucumber Step.
@@ -302,15 +301,15 @@ export const config: Options.Testrunner = {
      * @param {string}             result.error     error stack if scenario failed
      * @param {number}             result.duration  duration of scenario in milliseconds
      * @param {Object}             context          Cucumber World object
-     */ 
-    afterStep: async function (step, scenario, result, context) {
+     */
+    afterStep: async function(step, scenario, result, context) {
         console.log(`>> step:${JSON.stringify(step)}`);
         console.log(`>> scenario:${JSON.stringify(scenario)}`);
         console.log(`>> result:${JSON.stringify(result)}`);
-        if(!result.passed){
-            await browser.takeScreenshot()
+        if (!result.passed) {
+            await browser.takeScreenshot();
         }
-   },
+    }
     /**
      *
      * Runs after a Cucumber Scenario.
@@ -329,9 +328,8 @@ export const config: Options.Testrunner = {
      * @param {String}                   uri      path to feature file
      * @param {GherkinDocument.IFeature} feature  Cucumber feature object
      */
-     //afterFeature: function (uri, feature) {
-        
-    //},
+    // afterFeature: function (uri, feature) {
+    // },
     
     /**
      * Runs after a WebdriverIO command gets executed
@@ -377,8 +375,3 @@ export const config: Options.Testrunner = {
     // onReload: function(oldSessionId, newSessionId) {
     // }
 }
-
-
-
-
-

@@ -1,0 +1,57 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1674389306407' stop='1674389306418'>
+    <name>Demo feature: Demo_TC003Run Web  feature</name>
+    <title>Demo feature: Demo_TC003Run Web  feature</title>
+    <test-cases>
+        <test-case start='1674389306409' status='passed' stop='1674389306412'>
+            <name></name>
+            <title></title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='0-1'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='chrome-109.0.5414.75'/>
+            </parameters>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1674389306413' status='broken' stop='1674389306416'>
+            <name>Given A web page Login open</name>
+            <title>Given A web page Login open</title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='0-1'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='chrome-109.0.5414.75'/>
+            </parameters>
+            <steps/>
+            <attachments/>
+            <failure>
+                <message>Step "A web page Login open" is not defined. You can ignore this error by setting cucumberOpts.ignoreUndefinedDefinitions as true.</message>
+                <stack-trace>Step "A web page Login open" is not defined. You can ignore this error by setting cucumberOpts.ignoreUndefinedDefinitions as true.
+                	at Feature(D:\10749972_PUSL3120_Coursework\test\features\demo\login.feature):1:1
+                	at Scenario(&lt;TestID>Run Web  feature):4:5
+                	at Step(A web page Login open):5:7
+                </stack-trace>
+            </failure>
+        </test-case>
+        <test-case start='1674389306416' status='passed' stop='1674389306417'>
+            <name></name>
+            <title></title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='0-1'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='chrome-109.0.5414.75'/>
+            </parameters>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>

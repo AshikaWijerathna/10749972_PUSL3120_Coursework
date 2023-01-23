@@ -1,0 +1,83 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1674348211405' stop='1674348211414'>
+    <name>Demo feature: Demo_TC002Run Web  feature</name>
+    <title>Demo feature: Demo_TC002Run Web  feature</title>
+    <test-cases>
+        <test-case start='1674348211405' status='passed' stop='1674348211406'>
+            <name></name>
+            <title></title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='0-0'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='chrome-109.0.5414.75'/>
+            </parameters>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1674348211406' status='broken' stop='1674348211412'>
+            <name>Given A web page open</name>
+            <title>Given A web page open</title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='0-0'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='chrome-109.0.5414.75'/>
+            </parameters>
+            <steps/>
+            <attachments/>
+            <failure>
+                <message>Error: Invalid testid: undefined field to report step</message>
+                <stack-trace>Error: Invalid testid: undefined field to report step
+                    at Object.addStep (D:\10749972_PUSL3120_Coursework\test\helper\reporter.ts:17:24)
+                    at CustomWorld.&lt;anonymous> (D:\10749972_PUSL3120_Coursework\test\features\step-definitions\given.ts:9:14)
+                    at processTicksAndRejections (node:internal/process/task_queues:96:5)
+                    at async wrapPromiseWithTimeout (D:\10749972_PUSL3120_Coursework\node_modules\@cucumber\cucumber\src\time.ts:63:10)
+                    at async Object.run (D:\10749972_PUSL3120_Coursework\node_modules\@cucumber\cucumber\src\user_code_runner.ts:86:16)
+                    at async Object.run (D:\10749972_PUSL3120_Coursework\node_modules\@cucumber\cucumber\src\runtime\step_runner.ts:50:20)
+                    at async TestCaseRunner.invokeStep (D:\10749972_PUSL3120_Coursework\node_modules\@cucumber\cucumber\src\runtime\test_case_runner.ts:130:12)
+                    at async TestCaseRunner.runStep (D:\10749972_PUSL3120_Coursework\node_modules\@cucumber\cucumber\src\runtime\test_case_runner.ts:312:20)</stack-trace>
+            </failure>
+        </test-case>
+        <test-case start='1674348211413' status='broken' stop='1674348211413'>
+            <name>Then contain 15</name>
+            <title>Then contain 15</title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='0-0'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='chrome-109.0.5414.75'/>
+            </parameters>
+            <steps/>
+            <attachments/>
+            <failure>
+                <message>Step "contain 15" is not defined. You can ignore this error by setting cucumberOpts.ignoreUndefinedDefinitions as true.</message>
+                <stack-trace>Step "contain 15" is not defined. You can ignore this error by setting cucumberOpts.ignoreUndefinedDefinitions as true.
+                	at Feature(D:\10749972_PUSL3120_Coursework\test\features\demo\count.feature):1:1
+                	at Scenario(&lt;TestID>Run Web  feature):4:5
+                	at Step(contain &lt;ProductNumber>):6:7
+                </stack-trace>
+            </failure>
+        </test-case>
+        <test-case start='1674348211413' status='passed' stop='1674348211413'>
+            <name></name>
+            <title></title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='0-0'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='chrome-109.0.5414.75'/>
+            </parameters>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>
