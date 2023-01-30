@@ -1,0 +1,89 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1675070693869' stop='1675070744219'>
+    <name>SystemTest feature: Demo_TC005Run Web System feature</name>
+    <title>SystemTest feature: Demo_TC005Run Web System feature</title>
+    <test-cases>
+        <test-case start='1675070693870' status='passed' stop='1675070693875'>
+            <name></name>
+            <title></title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='1-3'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='firefox-109.0'/>
+            </parameters>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1675070693875' status='passed' stop='1675070729469'>
+            <name>Given A web page Regiter open</name>
+            <title>Given A web page Regiter open</title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='1-3'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='firefox-109.0'/>
+            </parameters>
+            <steps>
+                <step start='1675070693887' status='passed' stop='1675070693888'>
+                    <name>Open the web page</name>
+                    <title>Open the web page</title>
+                    <attachments/>
+                    <steps/>
+                </step>
+                <step start='1675070729467' status='passed' stop='1675070729467'>
+                    <name>Opened the web page</name>
+                    <title>Opened the web page</title>
+                    <attachments/>
+                    <steps/>
+                </step>
+            </steps>
+            <attachments/>
+        </test-case>
+        <test-case start='1675070729469' status='passed' stop='1675070744211'>
+            <name>When Enter</name>
+            <title>When Enter</title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='1-3'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='firefox-109.0'/>
+            </parameters>
+            <steps>
+                <step start='1675070729471' status='passed' stop='1675070729471'>
+                    <name>Enter</name>
+                    <title>Enter</title>
+                    <attachments/>
+                    <steps/>
+                </step>
+                <step start='1675070744195' status='passed' stop='1675070744196'>
+                    <name>Successfull</name>
+                    <title>Successfull</title>
+                    <attachments/>
+                    <steps/>
+                </step>
+            </steps>
+            <attachments/>
+        </test-case>
+        <test-case start='1675070744212' status='passed' stop='1675070744215'>
+            <name></name>
+            <title></title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='1-3'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='firefox-109.0'/>
+            </parameters>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>

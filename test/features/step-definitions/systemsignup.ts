@@ -1,4 +1,4 @@
-
+/* 
 import {Given,When,Then} from "@cucumber/cucumber";
 import chai from "chai";
 import allure from "@wdio/allure-reporter"
@@ -43,4 +43,4 @@ Then(/^Submit$/, async function(){
 
     reporter.addStep(this.testid,"info","Successfull")
 
-} ) 
+} ) */

@@ -1,103 +1,31 @@
 >> headless flag: N
 
-Execution of 8 workers started at 2023-01-22T21:22:29.745Z
+Execution of 5 workers started at 2023-01-30T15:53:56.783Z
 
-[0-0] >> headless flag: N
-[1-0] >> headless flag: N
 [0-1] >> headless flag: N
-[1-3] >> headless flag: N
-[0-2] >> headless flag: N
 [0-3] >> headless flag: N
-[1-2] >> headless flag: N
-[1-1] >> headless flag: N
-[1-2] RUNNING in firefox - file:///D:/10749972_PUSL3120_Coursework/test/features/demo/register.feature
-[0-2] RUNNING in chrome - file:///D:/10749972_PUSL3120_Coursework/test/features/demo/register.feature
-[0-2] >> World: {"gherkinDocument":{"feature":{"tags":[],"location":{"line":1,"column":1},"language":"en","keyword":"Feature","name":"Register feature","description":"","children":[{"scenario":{"id":"9","tags":[{"location":{"line":3,"column":5},"name":"@demo","id":"6"},{"location":{"line":3,"column":11},"name":"@smoke","id":"7"},{"location":{"line":3,"column":18},"name":"@debug","id":"8"}],"location":{"line":4,"column":5},"keyword":"Scenario Outline","name":"<TestID>Run Web  feature","description":"","steps":[{"id":"0","location":{"line":5,"column":7},"keyword":"Given ","keywordType":"Context","text":"A web page Regiter open"},{"id":"1","location":{"line":6,"column":7},"keyword":"When ","keywordType":"Action","text":"Enter"},{"id":"2","location":{"line":7,"column":7},"keyword":"Then ","keywordType":"Outcome","text":"Submit"}],"examples":[{"id":"5","tags":[],"location":{"line":8,"column":7},"keyword":"Examples","name":"","description":"","tableHeader":{"id":"3","location":{"line":9,"column":12},"cells":[{"location":{"line":9,"column":14},"value":"TestID"}]},"tableBody":[{"id":"4","location":{"line":10,"column":12},"cells":[{"location":{"line":10,"column":14},"value":"Demo_TC003"}]}]}]}}]},"comments":[],"uri":"D:\\10749972_PUSL3120_Coursework\\test\\features\\demo\\register.feature"},"pickle":{"id":"13","uri":"D:\\10749972_PUSL3120_Coursework\\test\\features\\demo\\register.feature","astNodeIds":["9","4"],"name":"Demo_TC003Run Web  feature","language":"en","steps":[{"id":"10","text":"A web page Regiter open","type":"Context","astNodeIds":["0","4"],"keyword":"Given "},{"id":"11","text":"Enter","type":"Action","astNodeIds":["1","4"],"keyword":"When "},{"id":"12","text":"Submit","type":"Outcome","astNodeIds":["2","4"],"keyword":"Then "}],"tags":[{"name":"@demo","astNodeId":"6"},{"name":"@smoke","astNodeId":"7"},{"name":"@debug","astNodeId":"8"}]},"testCaseStartedId":"31"}
-[0-2] 2023-01-22T21:22:55.695Z [[32mINFO[39m]: [Demo_TC003Run Web  feature]: Open the web page
-[1-2] >> World: {"gherkinDocument":{"feature":{"tags":[],"location":{"line":1,"column":1},"language":"en","keyword":"Feature","name":"Register feature","description":"","children":[{"scenario":{"id":"9","tags":[{"location":{"line":3,"column":5},"name":"@demo","id":"6"},{"location":{"line":3,"column":11},"name":"@smoke","id":"7"},{"location":{"line":3,"column":18},"name":"@debug","id":"8"}],"location":{"line":4,"column":5},"keyword":"Scenario Outline","name":"<TestID>Run Web  feature","description":"","steps":[{"id":"0","location":{"line":5,"column":7},"keyword":"Given ","keywordType":"Context","text":"A web page Regiter open"},{"id":"1","location":{"line":6,"column":7},"keyword":"When ","keywordType":"Action","text":"Enter"},{"id":"2","location":{"line":7,"column":7},"keyword":"Then ","keywordType":"Outcome","text":"Submit"}],"examples":[{"id":"5","tags":[],"location":{"line":8,"column":7},"keyword":"Examples","name":"","description":"","tableHeader":{"id":"3","location":{"line":9,"column":12},"cells":[{"location":{"line":9,"column":14},"value":"TestID"}]},"tableBody":[{"id":"4","location":{"line":10,"column":12},"cells":[{"location":{"line":10,"column":14},"value":"Demo_TC003"}]}]}]}}]},"comments":[],"uri":"D:\\10749972_PUSL3120_Coursework\\test\\features\\demo\\register.feature"},"pickle":{"id":"13","uri":"D:\\10749972_PUSL3120_Coursework\\test\\features\\demo\\register.feature","astNodeIds":["9","4"],"name":"Demo_TC003Run Web  feature","language":"en","steps":[{"id":"10","text":"A web page Regiter open","type":"Context","astNodeIds":["0","4"],"keyword":"Given "},{"id":"11","text":"Enter","type":"Action","astNodeIds":["1","4"],"keyword":"When "},{"id":"12","text":"Submit","type":"Outcome","astNodeIds":["2","4"],"keyword":"Then "}],"tags":[{"name":"@demo","astNodeId":"6"},{"name":"@smoke","astNodeId":"7"},{"name":"@debug","astNodeId":"8"}]},"testCaseStartedId":"31"}
-[1-2] 2023-01-22T21:23:00.436Z [[32mINFO[39m]: [Demo_TC003Run Web  feature]: Open the web page
-[0-2] 2023-01-22T21:23:29.311Z [[32mINFO[39m]: [Demo_TC003Run Web  feature]: Opened the web page
-[0-2] >> step:{"id":"10","text":"A web page Regiter open","type":"Context","astNodeIds":["0","4"],"keyword":"Given "}
-[0-2] >> scenario:{"id":"0","uri":"D:\\10749972_PUSL3120_Coursework\\test\\features\\demo\\register.feature","astNodeIds":["9","4"],"name":"Demo_TC003Run Web  feature","language":"en","steps":[{"id":"10","text":"A web page Regiter open","type":"Context","astNodeIds":["0","4"],"keyword":"Given "},{"id":"11","text":"Enter","type":"Action","astNodeIds":["1","4"],"keyword":"When "},{"id":"12","text":"Submit","type":"Outcome","astNodeIds":["2","4"],"keyword":"Then "}],"tags":[{"name":"@demo","astNodeId":"6"},{"name":"@smoke","astNodeId":"7"},{"name":"@debug","astNodeId":"8"}]}
-[0-2] >> result:{"passed":true,"duration":618.349099}
-[0-2] 2023-01-22T21:23:29.316Z [[32mINFO[39m]: [Demo_TC003Run Web  feature]: Enter
-[1-2] 2023-01-22T21:23:29.837Z [[32mINFO[39m]: [Demo_TC003Run Web  feature]: Opened the web page
-[1-2] >> step:{"id":"10","text":"A web page Regiter open","type":"Context","astNodeIds":["0","4"],"keyword":"Given "}
-[1-2] >> scenario:{"id":"0","uri":"D:\\10749972_PUSL3120_Coursework\\test\\features\\demo\\register.feature","astNodeIds":["9","4"],"name":"Demo_TC003Run Web  feature","language":"en","steps":[{"id":"10","text":"A web page Regiter open","type":"Context","astNodeIds":["0","4"],"keyword":"Given "},{"id":"11","text":"Enter","type":"Action","astNodeIds":["1","4"],"keyword":"When "},{"id":"12","text":"Submit","type":"Outcome","astNodeIds":["2","4"],"keyword":"Then "}],"tags":[{"name":"@demo","astNodeId":"6"},{"name":"@smoke","astNodeId":"7"},{"name":"@debug","astNodeId":"8"}]}
-[1-2] >> result:{"passed":true,"duration":404.059399}
-[1-2] 2023-01-22T21:23:29.839Z [[32mINFO[39m]: [Demo_TC003Run Web  feature]: Enter
-[0-2] 2023-01-22T21:23:43.806Z [[32mINFO[39m]: [Demo_TC003Run Web  feature]: Successfull
+[0-2] >> headless flag: N
+[0-0] >> headless flag: N
+[0-3] RUNNING in chrome - file:///D:/10749972_PUSL3120_Coursework/test/features/demo/systemTest.feature
+[0-3] >> World: {"gherkinDocument":{"feature":{"tags":[],"location":{"line":1,"column":1},"language":"en","keyword":"Feature","name":"SystemTest feature","description":"","children":[{"scenario":{"id":"11","tags":[{"location":{"line":3,"column":5},"name":"@demo","id":"8"},{"location":{"line":3,"column":11},"name":"@smoke","id":"9"},{"location":{"line":3,"column":18},"name":"@debug","id":"10"}],"location":{"line":4,"column":5},"keyword":"Scenario Outline","name":"<TestID>Run Web System feature","description":"","steps":[{"id":"0","location":{"line":5,"column":7},"keyword":"Given ","keywordType":"Context","text":"A web page Regiter open"},{"id":"1","location":{"line":6,"column":7},"keyword":"When ","keywordType":"Action","text":"Enter"},{"id":"2","location":{"line":7,"column":7},"keyword":"When ","keywordType":"Action","text":"Submit"},{"id":"3","location":{"line":8,"column":7},"keyword":"When ","keywordType":"Action","text":"Scroll down"},{"id":"4","location":{"line":9,"column":7},"keyword":"Then ","keywordType":"Outcome","text":"Navigate to the pages"}],"examples":[{"id":"7","tags":[],"location":{"line":10,"column":7},"keyword":"Examples","name":"","description":"","tableHeader":{"id":"5","location":{"line":11,"column":12},"cells":[{"location":{"line":11,"column":14},"value":"TestID"}]},"tableBody":[{"id":"6","location":{"line":12,"column":12},"cells":[{"location":{"line":12,"column":14},"value":"Demo_TC005"}]}]}]}}]},"comments":[],"uri":"D:\\10749972_PUSL3120_Coursework\\test\\features\\demo\\systemTest.feature"},"pickle":{"id":"17","uri":"D:\\10749972_PUSL3120_Coursework\\test\\features\\demo\\systemTest.feature","astNodeIds":["11","6"],"name":"Demo_TC005Run Web System feature","language":"en","steps":[{"id":"12","text":"A web page Regiter open","type":"Context","astNodeIds":["0","6"],"keyword":"Given "},{"id":"13","text":"Enter","type":"Action","astNodeIds":["1","6"],"keyword":"When "},{"id":"14","text":"Submit","type":"Action","astNodeIds":["2","6"],"keyword":"When "},{"id":"15","text":"Scroll down","type":"Action","astNodeIds":["3","6"],"keyword":"When "},{"id":"16","text":"Navigate to the pages","type":"Outcome","astNodeIds":["4","6"],"keyword":"Then "}],"tags":[{"name":"@demo","astNodeId":"8"},{"name":"@smoke","astNodeId":"9"},{"name":"@debug","astNodeId":"10"}]},"testCaseStartedId":"39"}
+[0-3] 2023-01-30T15:54:02.801Z [[32mINFO[39m]: [Demo_TC005Run Web System feature]: Open the web page
+[0-4] >> headless flag: N
+[0-3] 2023-01-30T15:54:07.756Z [[32mINFO[39m]: [Demo_TC005Run Web System feature]: Opened the web page
+[0-3] >> step:{"id":"12","text":"A web page Regiter open","type":"Context","astNodeIds":["0","6"],"keyword":"Given "}
+[0-3] >> scenario:{"id":"0","uri":"D:\\10749972_PUSL3120_Coursework\\test\\features\\demo\\systemTest.feature","astNodeIds":["11","6"],"name":"Demo_TC005Run Web System feature","language":"en","steps":[{"id":"12","text":"A web page Regiter open","type":"Context","astNodeIds":["0","6"],"keyword":"Given "},{"id":"13","text":"Enter","type":"Action","astNodeIds":["1","6"],"keyword":"When "},{"id":"14","text":"Submit","type":"Action","astNodeIds":["2","6"],"keyword":"When "},{"id":"15","text":"Scroll down","type":"Action","astNodeIds":["3","6"],"keyword":"When "},{"id":"16","text":"Navigate to the pages","type":"Outcome","astNodeIds":["4","6"],"keyword":"Then "}],"tags":[{"name":"@demo","astNodeId":"8"},{"name":"@smoke","astNodeId":"9"},{"name":"@debug","astNodeId":"10"}]}
+[0-3] >> result:{"passed":true,"duration":957.721899}
+[0-3] 2023-01-30T15:54:07.758Z [[32mINFO[39m]: [Demo_TC005Run Web System feature]: Enter
+[0-3] 2023-01-30T15:54:22.164Z [[32mINFO[39m]: [Demo_TC005Run Web System feature]: Successfull
 
 The execution has stopped!
 You can now go into the browser or use the command line as REPL
 (To exit, press ^C again or type .exit)
 
-[0-2] › [0-2] >> step:{"id":"11","text":"Enter","type":"Action","astNodeIds":["1","4"],"keyword":"When "}
-[0-2] >> scenario:{"id":"0","uri":"D:\\10749972_PUSL3120_Coursework\\test\\features\\demo\\register.feature","astNodeIds":["9","4"],"name":"Demo_TC003Run Web  feature","language":"en","steps":[{"id":"10","text":"A web page Regiter open","type":"Context","astNodeIds":["0","4"],"keyword":"Given "},{"id":"11","text":"Enter","type":"Action","astNodeIds":["1","4"],"keyword":"When "},{"id":"12","text":"Submit","type":"Outcome","astNodeIds":["2","4"],"keyword":"Then "}],"tags":[{"name":"@demo","astNodeId":"6"},{"name":"@smoke","astNodeId":"7"},{"name":"@debug","astNodeId":"8"}]}
-[0-2] >> result:{"passed":true,"duration":493.726899}
-[0-2] 2023-01-22T21:23:43.813Z [[32mINFO[39m]: [Demo_TC003Run Web  feature]: Submit
-[1-2] 2023-01-22T21:23:44.170Z [[32mINFO[39m]: [Demo_TC003Run Web  feature]: Successfull
-[1-2] >> step:{"id":"11","text":"Enter","type":"Action","astNodeIds":["1","4"],"keyword":"When "}
-[1-2] >> scenario:{"id":"0","uri":"D:\\10749972_PUSL3120_Coursework\\test\\features\\demo\\register.feature","astNodeIds":["9","4"],"name":"Demo_TC003Run Web  feature","language":"en","steps":[{"id":"10","text":"A web page Regiter open","type":"Context","astNodeIds":["0","4"],"keyword":"Given "},{"id":"11","text":"Enter","type":"Action","astNodeIds":["1","4"],"keyword":"When "},{"id":"12","text":"Submit","type":"Outcome","astNodeIds":["2","4"],"keyword":"Then "}],"tags":[{"name":"@demo","astNodeId":"6"},{"name":"@smoke","astNodeId":"7"},{"name":"@debug","astNodeId":"8"}]}
-[1-2] >> result:{"passed":true,"duration":333.4722}
-[1-2] 2023-01-22T21:23:44.174Z [[32mINFO[39m]: [Demo_TC003Run Web  feature]: Submit
-[0-2] >> step:{"id":"12","text":"Submit","type":"Outcome","astNodeIds":["2","4"],"keyword":"Then "}
-[0-2] >> scenario:{"id":"0","uri":"D:\\10749972_PUSL3120_Coursework\\test\\features\\demo\\register.feature","astNodeIds":["9","4"],"name":"Demo_TC003Run Web  feature","language":"en","steps":[{"id":"10","text":"A web page Regiter open","type":"Context","astNodeIds":["0","4"],"keyword":"Given "},{"id":"11","text":"Enter","type":"Action","astNodeIds":["1","4"],"keyword":"When "},{"id":"12","text":"Submit","type":"Outcome","astNodeIds":["2","4"],"keyword":"Then "}],"tags":[{"name":"@demo","astNodeId":"6"},{"name":"@smoke","astNodeId":"7"},{"name":"@debug","astNodeId":"8"}]}
-[0-2] >> result:{"passed":false,"error":"Error: Can't call click on element with selector \"/html/body/app-root/app-loginpage/div/div/form/app-helpbtn/div/button\" because element wasn't found\n    at processTicksAndRejections (node:internal/process/task_queues:96:5)\n    at async CustomWorld.<anonymous> (D:\\10749972_PUSL3120_Coursework\\test\\features\\step-definitions\\systemsignup.ts:40:5)","duration":136.255399}
-[0-2] Error in "0: Then Submit"
-Error: Can't call click on element with selector "/html/body/app-root/app-loginpage/div/div/form/app-helpbtn/div/button" because element wasn't found
-    at processTicksAndRejections (node:internal/process/task_queues:96:5)
-    at async CustomWorld.<anonymous> (D:\10749972_PUSL3120_Coursework\test\features\step-definitions\systemsignup.ts:40:5)
-[1-2] >> step:{"id":"12","text":"Submit","type":"Outcome","astNodeIds":["2","4"],"keyword":"Then "}
-[1-2] >> scenario:{"id":"0","uri":"D:\\10749972_PUSL3120_Coursework\\test\\features\\demo\\register.feature","astNodeIds":["9","4"],"name":"Demo_TC003Run Web  feature","language":"en","steps":[{"id":"10","text":"A web page Regiter open","type":"Context","astNodeIds":["0","4"],"keyword":"Given "},{"id":"11","text":"Enter","type":"Action","astNodeIds":["1","4"],"keyword":"When "},{"id":"12","text":"Submit","type":"Outcome","astNodeIds":["2","4"],"keyword":"Then "}],"tags":[{"name":"@demo","astNodeId":"6"},{"name":"@smoke","astNodeId":"7"},{"name":"@debug","astNodeId":"8"}]}
-[1-2] >> result:{"passed":false,"error":"Error: Can't call click on element with selector \"/html/body/app-root/app-loginpage/div/div/form/app-helpbtn/div/button\" because element wasn't found\n    at processTicksAndRejections (node:internal/process/task_queues:96:5)\n    at async CustomWorld.<anonymous> (D:\\10749972_PUSL3120_Coursework\\test\\features\\step-definitions\\systemsignup.ts:40:5)","duration":80.5221}
-[1-2] Error in "0: Then Submit"
-Error: Can't call click on element with selector "/html/body/app-root/app-loginpage/div/div/form/app-helpbtn/div/button" because element wasn't found
-    at processTicksAndRejections (node:internal/process/task_queues:96:5)
-    at async CustomWorld.<anonymous> (D:\10749972_PUSL3120_Coursework\test\features\step-definitions\systemsignup.ts:40:5)
-[0-2] FAILED in chrome - file:///D:/10749972_PUSL3120_Coursework/test/features/demo/register.feature
-[1-2] FAILED in firefox - file:///D:/10749972_PUSL3120_Coursework/test/features/demo/register.feature
+[0-3] › [0-3] >> step:{"id":"13","text":"Enter","type":"Action","astNodeIds":["1","6"],"keyword":"When "}
+[0-3] >> scenario:{"id":"0","uri":"D:\\10749972_PUSL3120_Coursework\\test\\features\\demo\\systemTest.feature","astNodeIds":["11","6"],"name":"Demo_TC005Run Web System feature","language":"en","steps":[{"id":"12","text":"A web page Regiter open","type":"Context","astNodeIds":["0","6"],"keyword":"Given "},{"id":"13","text":"Enter","type":"Action","astNodeIds":["1","6"],"keyword":"When "},{"id":"14","text":"Submit","type":"Action","astNodeIds":["2","6"],"keyword":"When "},{"id":"15","text":"Scroll down","type":"Action","astNodeIds":["3","6"],"keyword":"When "},{"id":"16","text":"Navigate to the pages","type":"Outcome","astNodeIds":["4","6"],"keyword":"Then "}],"tags":[{"name":"@demo","astNodeId":"8"},{"name":"@smoke","astNodeId":"9"},{"name":"@debug","astNodeId":"10"}]}
+[0-3] >> result:{"passed":true,"duration":408.652799}
+[0-3] 2023-01-30T15:54:22.168Z [[32mINFO[39m]: [Demo_TC005Run Web System feature]: Submit
+[0-3] FAILED in chrome - file:///D:/10749972_PUSL3120_Coursework/test/features/demo/systemTest.feature
 
- "spec" Reporter:
-------------------------------------------------------------------
-[chrome 109.0.5414.75 windows #0-2] Running: chrome (v109.0.5414.75) on windows
-[chrome 109.0.5414.75 windows #0-2] Session ID: 1e638df76dffd81d21ac4b258e17aff4
-[chrome 109.0.5414.75 windows #0-2]
-[chrome 109.0.5414.75 windows #0-2] » \test\features\demo\register.feature
-[chrome 109.0.5414.75 windows #0-2] Register feature
-[chrome 109.0.5414.75 windows #0-2] Demo_TC003Run Web  feature
-[chrome 109.0.5414.75 windows #0-2]    ✓ Given A web page Regiter open
-[chrome 109.0.5414.75 windows #0-2]    ✓ When Enter
-[chrome 109.0.5414.75 windows #0-2]    ✖ Then Submit
-[chrome 109.0.5414.75 windows #0-2]
-[chrome 109.0.5414.75 windows #0-2] 2 passing (1m 37.2s)
-[chrome 109.0.5414.75 windows #0-2] 1 failing
-[chrome 109.0.5414.75 windows #0-2]
-[chrome 109.0.5414.75 windows #0-2] 1) Demo_TC003Run Web  feature Then Submit
-[chrome 109.0.5414.75 windows #0-2] Error: Can't call click on element with selector "/html/body/app-root/app-loginpage/div/div/form/app-helpbtn/div/button" because element wasn't found
-[chrome 109.0.5414.75 windows #0-2] Error: Can't call click on element with selector "/html/body/app-root/app-loginpage/div/div/form/app-helpbtn/div/button" because element wasn't found
-[chrome 109.0.5414.75 windows #0-2]     at processTicksAndRejections (node:internal/process/task_queues:96:5)
-[chrome 109.0.5414.75 windows #0-2]     at async CustomWorld.<anonymous> (D:\10749972_PUSL3120_Coursework\test\features\step-definitions\systemsignup.ts:40:5)
-------------------------------------------------------------------
-[firefox 109.0 windows #1-2] Running: firefox (v109.0) on windows
-[firefox 109.0 windows #1-2] Session ID: 99304698-f383-43d4-9a1d-4204dac01f35
-[firefox 109.0 windows #1-2]
-[firefox 109.0 windows #1-2] » \test\features\demo\register.feature
-[firefox 109.0 windows #1-2] Register feature
-[firefox 109.0 windows #1-2] Demo_TC003Run Web  feature
-[firefox 109.0 windows #1-2]    ✓ Given A web page Regiter open
-[firefox 109.0 windows #1-2]    ✓ When Enter
-[firefox 109.0 windows #1-2]    ✖ Then Submit
-[firefox 109.0 windows #1-2]
-[firefox 109.0 windows #1-2] 2 passing (1m 32.2s)
-[firefox 109.0 windows #1-2] 1 failing
-[firefox 109.0 windows #1-2]
-[firefox 109.0 windows #1-2] 1) Demo_TC003Run Web  feature Then Submit
-[firefox 109.0 windows #1-2] Error: Can't call click on element with selector "/html/body/app-root/app-loginpage/div/div/form/app-helpbtn/div/button" because element wasn't found
-[firefox 109.0 windows #1-2] Error: Can't call click on element with selector "/html/body/app-root/app-loginpage/div/div/form/app-helpbtn/div/button" because element wasn't found
-[firefox 109.0 windows #1-2]     at processTicksAndRejections (node:internal/process/task_queues:96:5)
-[firefox 109.0 windows #1-2]     at async CustomWorld.<anonymous> (D:\10749972_PUSL3120_Coursework\test\features\step-definitions\systemsignup.ts:40:5)
-
-
-Spec Files:	 0 passed, 2 failed, 6 skipped, 8 total (100% completed) in 00:02:02 
+Spec Files:	 0 passed, 1 failed, 4 skipped, 5 total (100% completed) in 00:02:33 
 

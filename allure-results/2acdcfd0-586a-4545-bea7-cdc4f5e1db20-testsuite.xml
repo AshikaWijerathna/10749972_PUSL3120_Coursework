@@ -1,0 +1,119 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1675086796251' stop='1675087416972'>
+    <name>SystemTest feature: Demo_TC005Run Web System feature</name>
+    <title>SystemTest feature: Demo_TC005Run Web System feature</title>
+    <test-cases>
+        <test-case start='1675086796252' status='passed' stop='1675086796253'>
+            <name></name>
+            <title></title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='1-3'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='firefox-109.0'/>
+            </parameters>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1675086796254' status='passed' stop='1675086802525'>
+            <name>Given A web page Regiter open</name>
+            <title>Given A web page Regiter open</title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='1-3'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='firefox-109.0'/>
+            </parameters>
+            <steps>
+                <step start='1675086796260' status='passed' stop='1675086796260'>
+                    <name>Open the web page</name>
+                    <title>Open the web page</title>
+                    <attachments/>
+                    <steps/>
+                </step>
+                <step start='1675086802523' status='passed' stop='1675086802523'>
+                    <name>Opened the web page</name>
+                    <title>Opened the web page</title>
+                    <attachments/>
+                    <steps/>
+                </step>
+            </steps>
+            <attachments/>
+        </test-case>
+        <test-case start='1675086802525' status='passed' stop='1675086816739'>
+            <name>When Enter</name>
+            <title>When Enter</title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='1-3'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='firefox-109.0'/>
+            </parameters>
+            <steps>
+                <step start='1675086802525' status='passed' stop='1675086802525'>
+                    <name>Enter</name>
+                    <title>Enter</title>
+                    <attachments/>
+                    <steps/>
+                </step>
+                <step start='1675086816736' status='passed' stop='1675086816736'>
+                    <name>Successfull</name>
+                    <title>Successfull</title>
+                    <attachments/>
+                    <steps/>
+                </step>
+            </steps>
+            <attachments/>
+        </test-case>
+        <test-case start='1675086816739' status='broken' stop='1675087416968'>
+            <name>Then Submit</name>
+            <title>Then Submit</title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='1-3'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='firefox-109.0'/>
+            </parameters>
+            <steps>
+                <step start='1675086816741' status='passed' stop='1675086816741'>
+                    <name>Submit</name>
+                    <title>Submit</title>
+                    <attachments/>
+                    <steps/>
+                </step>
+            </steps>
+            <attachments>
+                <attachment title='Screenshot' source='9c4a74e4-a1de-40ab-9566-09f53e41b2bb-attachment.png' type='image/png' size='73023'/>
+            </attachments>
+            <failure>
+                <message>Error: function timed out, ensure the promise resolves within 600000 milliseconds</message>
+                <stack-trace>Error: function timed out, ensure the promise resolves within 600000 milliseconds
+                    at Timeout.&lt;anonymous> (D:\10749972_PUSL3120_Coursework\node_modules\@cucumber\cucumber\src\time.ts:60:14)
+                    at listOnTimeout (node:internal/timers:559:17)
+                    at processTimers (node:internal/timers:502:7)</stack-trace>
+            </failure>
+        </test-case>
+        <test-case start='1675087416969' status='passed' stop='1675087416970'>
+            <name></name>
+            <title></title>
+            <labels>
+                <label name='language' value='javascript'/>
+                <label name='framework' value='wdio'/>
+                <label name='thread' value='1-3'/>
+            </labels>
+            <parameters>
+                <parameter kind='argument' name='browser' value='firefox-109.0'/>
+            </parameters>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>
