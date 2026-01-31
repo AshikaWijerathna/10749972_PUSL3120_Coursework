@@ -46,7 +46,7 @@
     "mocha": "^10.2.0",
     "mongoose": "^5.13.15",
     "nyc": "^15.1.0",
-    "rewire": "^6.0.0",
+    "rewire": "^9.0.1",
     "screenfull": "^3.3.0",
     "sinon": "^15.0.1",
     "sinon-chai": "^3.7.0",
